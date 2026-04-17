@@ -1,0 +1,118 @@
+
+> client@1.0.0 dev
+> vite
+
+
+  VITE v5.4.21  ready in 1012 ms
+
+  ➜  Local:   http://localhost:3000/
+  ➜  Network: use --host to expose
+9:56:03 AM [vite] page reload tailwind.config.js
+9:58:51 AM [vite] page reload index.html
+9:58:53 AM [vite] Pre-transform error: [postcss] /mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/src/index.css:55:5: The `border-terminal-green` class does not exist. If `border-terminal-green` is a custom class, make sure it is defined within a `@layer` directive.
+9:58:53 AM [vite] Internal server error: [postcss] /mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/src/index.css:55:5: The `border-terminal-green` class does not exist. If `border-terminal-green` is a custom class, make sure it is defined within a `@layer` directive.
+  Plugin: vite:css
+  File: /mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/src/index.css:55:4
+  53 |  @layer components {
+  54 |    .terminal-box {
+  55 |      @apply border border-terminal-green bg-terminal-darker p-4 rounded;
+     |      ^
+  56 |      box-shadow: 0 0 10px rgba(0, 255, 0, 0.2), inset 0 0 20px rgba(0, 255, 0, 0.05);
+  57 |    }
+      at Input.error (/mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/postcss/lib/input.js:135:16)
+      at AtRule.error (/mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/postcss/lib/node.js:146:32)
+      at processApply (/mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:380:29)
+      at /mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:551:9
+      at /mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/tailwindcss/lib/processTailwindFeatures.js:55:50
+      at async plugins (/mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/tailwindcss/lib/plugin.js:38:17)
+      at async LazyResult.runAsync (/mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/postcss/lib/lazy-result.js:293:11)
+      at async compileCSS (file:///mnt/c/Users/letsl/OneDrive/Desktop/DevOps%20jobs%20portal%20(India-focused)/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36898:21)
+      at async TransformPluginContext.transform (file:///mnt/c/Users/letsl/OneDrive/Desktop/DevOps%20jobs%20portal%20(India-focused)/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36171:11)
+      at async PluginContainer.transform (file:///mnt/c/Users/letsl/OneDrive/Desktop/DevOps%20jobs%20portal%20(India-focused)/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///mnt/c/Users/letsl/OneDrive/Desktop/DevOps%20jobs%20portal%20(India-focused)/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///mnt/c/Users/letsl/OneDrive/Desktop/DevOps%20jobs%20portal%20(India-focused)/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+9:58:53 AM [vite] Internal server error: [postcss] /mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/src/index.css:55:5: The `border-terminal-green` class does not exist. If `border-terminal-green` is a custom class, make sure it is defined within a `@layer` directive.
+  Plugin: vite:css
+  File: /mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/src/index.css:55:4
+  53 |  @layer components {
+  54 |    .terminal-box {
+  55 |      @apply border border-terminal-green bg-terminal-darker p-4 rounded;
+     |      ^
+  56 |      box-shadow: 0 0 10px rgba(0, 255, 0, 0.2), inset 0 0 20px rgba(0, 255, 0, 0.05);
+  57 |    }
+      at Input.error (/mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/postcss/lib/input.js:135:16)
+      at AtRule.error (/mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/postcss/lib/node.js:146:32)
+      at processApply (/mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:380:29)
+      at /mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:551:9
+      at /mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/tailwindcss/lib/processTailwindFeatures.js:55:50
+      at async plugins (/mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/tailwindcss/lib/plugin.js:38:17)
+      at async LazyResult.runAsync (/mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/postcss/lib/lazy-result.js:293:11)
+      at async compileCSS (file:///mnt/c/Users/letsl/OneDrive/Desktop/DevOps%20jobs%20portal%20(India-focused)/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36898:21)
+      at async TransformPluginContext.transform (file:///mnt/c/Users/letsl/OneDrive/Desktop/DevOps%20jobs%20portal%20(India-focused)/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36171:11)
+      at async PluginContainer.transform (file:///mnt/c/Users/letsl/OneDrive/Desktop/DevOps%20jobs%20portal%20(India-focused)/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///mnt/c/Users/letsl/OneDrive/Desktop/DevOps%20jobs%20portal%20(India-focused)/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///mnt/c/Users/letsl/OneDrive/Desktop/DevOps%20jobs%20portal%20(India-focused)/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+9:58:53 AM [vite] Internal server error: [postcss] /mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/src/index.css:55:5: The `border-terminal-green` class does not exist. If `border-terminal-green` is a custom class, make sure it is defined within a `@layer` directive.
+  Plugin: vite:css
+  File: /mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/src/index.css:55:4
+  53 |  @layer components {
+  54 |    .terminal-box {
+  55 |      @apply border border-terminal-green bg-terminal-darker p-4 rounded;
+     |      ^
+  56 |      box-shadow: 0 0 10px rgba(0, 255, 0, 0.2), inset 0 0 20px rgba(0, 255, 0, 0.05);
+  57 |    }
+      at Input.error (/mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/postcss/lib/input.js:135:16)
+      at AtRule.error (/mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/postcss/lib/node.js:146:32)
+      at processApply (/mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:380:29)
+      at /mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:551:9
+      at /mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/tailwindcss/lib/processTailwindFeatures.js:55:50
+      at async plugins (/mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/tailwindcss/lib/plugin.js:38:17)
+      at async LazyResult.runAsync (/mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/postcss/lib/lazy-result.js:293:11)
+      at async compileCSS (file:///mnt/c/Users/letsl/OneDrive/Desktop/DevOps%20jobs%20portal%20(India-focused)/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36898:21)
+      at async TransformPluginContext.transform (file:///mnt/c/Users/letsl/OneDrive/Desktop/DevOps%20jobs%20portal%20(India-focused)/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36171:11)
+      at async PluginContainer.transform (file:///mnt/c/Users/letsl/OneDrive/Desktop/DevOps%20jobs%20portal%20(India-focused)/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///mnt/c/Users/letsl/OneDrive/Desktop/DevOps%20jobs%20portal%20(India-focused)/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///mnt/c/Users/letsl/OneDrive/Desktop/DevOps%20jobs%20portal%20(India-focused)/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+9:59:41 AM [vite] Internal server error: [postcss] /mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/src/index.css:55:5: The `border-terminal-green` class does not exist. If `border-terminal-green` is a custom class, make sure it is defined within a `@layer` directive.
+  Plugin: vite:css
+  File: /mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/src/index.css:55:4
+  53 |  @layer components {
+  54 |    .terminal-box {
+  55 |      @apply border border-terminal-green bg-terminal-darker p-4 rounded;
+     |      ^
+  56 |      box-shadow: 0 0 10px rgba(0, 255, 0, 0.2), inset 0 0 20px rgba(0, 255, 0, 0.05);
+  57 |    }
+      at Input.error (/mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/postcss/lib/input.js:135:16)
+      at AtRule.error (/mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/postcss/lib/node.js:146:32)
+      at processApply (/mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:380:29)
+      at /mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:551:9
+      at /mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/tailwindcss/lib/processTailwindFeatures.js:55:50
+      at async plugins (/mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/tailwindcss/lib/plugin.js:38:17)
+      at async LazyResult.runAsync (/mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/postcss/lib/lazy-result.js:293:11)
+      at async compileCSS (file:///mnt/c/Users/letsl/OneDrive/Desktop/DevOps%20jobs%20portal%20(India-focused)/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36898:21)
+      at async TransformPluginContext.transform (file:///mnt/c/Users/letsl/OneDrive/Desktop/DevOps%20jobs%20portal%20(India-focused)/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36171:11)
+      at async PluginContainer.transform (file:///mnt/c/Users/letsl/OneDrive/Desktop/DevOps%20jobs%20portal%20(India-focused)/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///mnt/c/Users/letsl/OneDrive/Desktop/DevOps%20jobs%20portal%20(India-focused)/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///mnt/c/Users/letsl/OneDrive/Desktop/DevOps%20jobs%20portal%20(India-focused)/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+10:00:05 AM [vite] Internal server error: [postcss] /mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/src/index.css:55:5: The `border-terminal-green` class does not exist. If `border-terminal-green` is a custom class, make sure it is defined within a `@layer` directive.
+  Plugin: vite:css
+  File: /mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/src/index.css:55:4
+  53 |  @layer components {
+  54 |    .terminal-box {
+  55 |      @apply border border-terminal-green bg-terminal-darker p-4 rounded;
+     |      ^
+  56 |      box-shadow: 0 0 10px rgba(0, 255, 0, 0.2), inset 0 0 20px rgba(0, 255, 0, 0.05);
+  57 |    }
+      at Input.error (/mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/postcss/lib/input.js:135:16)
+      at AtRule.error (/mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/postcss/lib/node.js:146:32)
+      at processApply (/mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:380:29)
+      at /mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/tailwindcss/lib/lib/expandApplyAtRules.js:551:9
+      at /mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/tailwindcss/lib/processTailwindFeatures.js:55:50
+      at async plugins (/mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/tailwindcss/lib/plugin.js:38:17)
+      at async LazyResult.runAsync (/mnt/c/Users/letsl/OneDrive/Desktop/DevOps jobs portal (India-focused)/client/node_modules/postcss/lib/lazy-result.js:293:11)
+      at async compileCSS (file:///mnt/c/Users/letsl/OneDrive/Desktop/DevOps%20jobs%20portal%20(India-focused)/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36898:21)
+      at async TransformPluginContext.transform (file:///mnt/c/Users/letsl/OneDrive/Desktop/DevOps%20jobs%20portal%20(India-focused)/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:36171:11)
+      at async PluginContainer.transform (file:///mnt/c/Users/letsl/OneDrive/Desktop/DevOps%20jobs%20portal%20(India-focused)/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:49099:18)
+      at async loadAndTransform (file:///mnt/c/Users/letsl/OneDrive/Desktop/DevOps%20jobs%20portal%20(India-focused)/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:51978:27)
+      at async viteTransformMiddleware (file:///mnt/c/Users/letsl/OneDrive/Desktop/DevOps%20jobs%20portal%20(India-focused)/client/node_modules/vite/dist/node/chunks/dep-BK3b2jBa.js:62106:24)
+10:01:32 AM [vite] page reload tailwind.config.js

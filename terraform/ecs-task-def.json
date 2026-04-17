@@ -1,0 +1,64 @@
+[
+  {
+    "name": "server",
+    "image": "${SERVER_IMAGE}",
+    "essential": true,
+    "portMappings": [
+      {
+        "containerPort": 5000,
+        "hostPort": 5000,
+        "protocol": "tcp"
+      }
+    ],
+    "environment": [
+      {"name": "PORT", "value": "5000"},
+      {"name": "NODE_ENV", "value": "production"}
+    ],
+    "secrets": [
+      {
+        "name": "MONGODB_URI",
+        "valueFrom": "${MONGODB_ARN}"
+      },
+      {
+        "name": "JWT_SECRET",
+        "valueFrom": "${JWT_SECRET_ARN}"
+      }
+    ],
+    "logConfiguration": {
+      "logDriver": "awslogs",
+      "options": {
+        "awslogs-group": "/ecs/devops-jobs",
+        "awslogs-region": "ap-south-1",
+        "awslogs-stream-prefix": "server"
+      }
+    },
+    "resourceRequirements": [
+      {"type": "MEMORY", "value": "512"},
+      {"type": "CPU", "value": "256"}
+    ]
+  },
+  {
+    "name": "client",
+    "image": "${CLIENT_IMAGE}",
+    "essential": true,
+    "portMappings": [
+      {
+        "containerPort": 80,
+        "hostPort": 80,
+        "protocol": "tcp"
+      }
+    ],
+    "logConfiguration": {
+      "logDriver": "awslogs",
+      "options": {
+        "awslogs-group": "/ecs/devops-jobs",
+        "awslogs-region": "ap-south-1",
+        "awslogs-stream-prefix": "client"
+      }
+    },
+    "resourceRequirements": [
+      {"type": "MEMORY", "value": "256"},
+      {"type": "CPU", "value": "128"}
+    ]
+  }
+]
